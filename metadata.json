@@ -1,0 +1,14 @@
+{
+  "name": "Aetheria",
+  "description": "Human Operating System - A quiet intelligence running beneath your life, tracking 12 areas of well-being across Inner, Relationship, and External worlds.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "AI-powered life coaching",
+    "Interactive life wheel visualization",
+    "Personalized well-being tracking"
+  ]
+}
